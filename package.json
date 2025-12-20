@@ -2,17 +2,24 @@
   "name": "dor-hasson-transcription",
   "version": "1.0.0",
   "description": "תמלול בעברית - אפליקציית התמלול של דור חסון",
+  "main": "git-dialog-main.cjs",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "git": "electron git-dialog-main.cjs",
+    "git-cli": "node git-commit.js",
+    "commit": "electron git-dialog-main.cjs"
   },
   "dependencies": {
+    "jsmediatags": "^3.9.7",
     "vue": "^3.4.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.0",
+    "electron": "^39.2.7",
+    "inquirer": "^13.1.0",
     "vite": "^5.0.0"
   }
 }

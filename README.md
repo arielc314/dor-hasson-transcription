@@ -39,31 +39,31 @@ npm run build
 
 האפליקציה מוכנה לפריסה על מספר פלטפורמות. קבצי התצורה כבר מוכנים:
 
-### Netlify (מומלץ - הכי קל)
+### Netlify (מומלץ - הכי קל) 🚀
+
+**דיפלוי אוטומטי מופעל!** כל push ל-`main` יגרום לדיפלוי אוטומטי.
 
 1. היכנס ל-[Netlify](https://www.netlify.com/) והתחבר עם GitHub
 2. לחץ על "Add new site" → "Import an existing project"
-3. בחר את ה-repository שלך
-4. Netlify יזהה אוטומטית את `netlify.toml` ויבצע את הפריסה
-5. האתר יהיה זמין תוך דקות!
+3. בחר את ה-repository שלך (`arielc314/dor-hasson-transcription`)
+4. Netlify יזהה אוטומטית את `netlify.toml` ויבצע את הפריסה הראשונית
+5. **מעכשיו, כל push ל-`main` יגרום לדיפלוי אוטומטי!** 🎉
+6. האתר יהיה זמין תוך דקות!
 
 ### Vercel
 
+**דיפלוי אוטומטי מופעל!** כל push ל-`main` יגרום לדיפלוי אוטומטי.
+
 1. היכנס ל-[Vercel](https://vercel.com/) והתחבר עם GitHub
 2. לחץ על "Add New Project"
-3. בחר את ה-repository שלך
-4. Vercel יזהה אוטומטית את `vercel.json` ויבצע את הפריסה
-5. האתר יהיה זמין מיד!
+3. בחר את ה-repository שלך (`arielc314/dor-hasson-transcription`)
+4. Vercel יזהה אוטומטית את `vercel.json` ויבצע את הפריסה הראשונית
+5. **מעכשיו, כל push ל-`main` יגרום לדיפלוי אוטומטי!** 🎉
+6. האתר יהיה זמין מיד!
 
 ### GitHub Pages
 
-1. ודא שהקוד שלך ב-GitHub repository
-2. לך ל-Settings → Pages ב-repository שלך
-3. בחר "GitHub Actions" כמקור הפריסה
-4. ה-workflow ב-`.github/workflows/deploy.yml` יפעל אוטומטית בכל push ל-main
-5. האתר יהיה זמין ב-`https://[username].github.io/dor-hasson-transcription/`
-
-**הערה:** עבור GitHub Pages, יש לעדכן את שם ה-repository ב-`vite.config.js` אם השם שונה.
+אם תרצה להשתמש ב-GitHub Pages, תצטרך ליצור workflow של GitHub Actions.
 
 ### פריסה ידנית
 

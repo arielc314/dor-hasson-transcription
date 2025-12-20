@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Commit</title>
+  <link rel="stylesheet" href="git-dialog.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-content">
+        <div id="branch-info" class="branch-info"></div>
+        <button id="refresh-btn" class="btn btn-small refresh-btn" title="Refresh">↻</button>
+      </div>
+    </header>
+
+    <div id="error-message" class="error-message" style="display: none;"></div>
+
+    <div id="loading" class="loading" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading...</p>
+    </div>
+
+    <div id="main-content" style="display: none;">
+      <!-- Files Selection -->
+      <section class="files-section">
+        <div class="section-header">
+          <h2>Files</h2>
+          <div class="file-actions">
+            <button id="select-all" class="btn btn-small">All</button>
+            <button id="deselect-all" class="btn btn-small">None</button>
+          </div>
+        </div>
+        <div id="files-list" class="files-list"></div>
+      </section>
+
+      <!-- Commit Message -->
+      <section class="commit-section">
+        <h2>Commit Message</h2>
+        <textarea 
+          id="commit-message" 
+          class="commit-textarea" 
+          placeholder="Enter commit message..."
+          rows="2"
+        ></textarea>
+      </section>
+
+      <!-- Actions -->
+      <section class="actions-section">
+        <label class="checkbox-label">
+          <input type="checkbox" id="push-checkbox">
+          <span>Push after commit</span>
+        </label>
+        <div class="action-buttons">
+          <button id="commit-btn" class="btn btn-primary">Commit</button>
+          <button id="cancel-btn" class="btn btn-secondary">Cancel</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="git-dialog.js"></script>
+</body>
+</html>
+
